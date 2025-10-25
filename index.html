@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Sederhana</title>
+    <style>
+        body, html {
+            height: 100%; /* Memastikan body mengisi seluruh viewport */
+            margin: 0; /* Menghilangkan margin default browser */
+            display: flex; /* Menggunakan flexbox untuk penataan */
+            justify-content: center; /* Menengahkan konten secara horizontal */
+            align-items: center; /* Menengahkan konten secara vertikal */
+            background-color: #f0f0f0; /* Warna latar belakang umum (bisa diubah) */
+        }
+
+        .container {
+            /* Menyesuaikan ukuran container agar teks berada di atas gambar */
+            position: relative;
+            text-align: center;
+        }
+
+        .image-container {
+            /* Gaya untuk gambar */
+            width: auto; /* Menggunakan lebar asli gambar */
+            height: auto; /* Menggunakan tinggi asli gambar */
+            border: 2px solid black; /* Opsional: menambahkan border pada gambar */
+            display: block;
+        }
+
+        .text-overlay {
+            position: absolute; /* Memposisikan teks di atas gambar */
+            top: 50%; /* Posisikan vertikal di tengah gambar */
+            left: 50%; /* Posisikan horizontal di tengah gambar */
+            transform: translate(-50%, -50%); /* Menyesuaikan posisi agar benar-benar di tengah */
+
+            font-size: 5vw; /* Ukuran teks besar, menggunakan viewport width agar responsif */
+            font-weight: bold;
+            color: white; /* Warna teks putih */
+            font-family: Arial, sans-serif; /* Pilihan font */
+            
+            /* Efek outline (stroke) hitam */
+            -webkit-text-stroke: 2px black; /* Untuk browser berbasis Webkit (Chrome, Safari) */
+            text-stroke: 2px black; /* Standar */
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5); /* Opsional: Tambahkan sedikit bayangan */
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <img src="564015163_1359555228869137_2088058738600050427_n.jpg" alt="Karakter Anime Chibi" class="image-container">
+        
+        <div class="text-overlay">
+            Kongbangwa :O
+        </div>
+    </div>
+
+</body>
+</html>
